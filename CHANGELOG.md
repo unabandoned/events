@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.3.7](https://github.com/unabandoned/events/compare/events-v3.3.6...events-v3.3.7) (2026-12-19)
+
+
+### Bug Fixes
+
+* stop dev-only commits from cutting releases ([#42](https://github.com/unabandoned/events/issues/42)) ([6244f34](https://github.com/unabandoned/events/commit/6244f34143ab8cacf1820a89e8a0b5e37cf9714a))
+
 ## [3.3.6](https://github.com/unabandoned/events/compare/events-v3.3.5...events-v3.3.6) (2026-09-22)
 
 
