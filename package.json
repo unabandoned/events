@@ -2,8 +2,6 @@
   "name": "@unabandoned/events",
   "version": "3.3.7",
   "files": [
-    "CHANGELOG.md",
-    "History.md",
     "events.js"
   ],
   "description": "Node's event emitter for all engines.",
