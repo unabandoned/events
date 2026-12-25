@@ -1,6 +1,6 @@
 {
   "name": "@unabandoned/events",
-  "version": "3.3.7",
+  "version": "3.3.8",
   "files": [
     "events.js"
   ],
