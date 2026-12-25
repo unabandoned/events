@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.3.8](https://github.com/unabandoned/events/compare/events-v3.3.7...events-v3.3.8) (2026-12-25)
+
+
+### Dependencies & maintenance
+
+* ship only runtime files ([#67](https://github.com/unabandoned/events/issues/67)) ([9513731](https://github.com/unabandoned/events/commit/9513731991afa6232fa420b54a3c6aaee5f05b5d))
+
 ## [3.3.7](https://github.com/unabandoned/events/compare/events-v3.3.6...events-v3.3.7) (2026-12-19)
 
 
